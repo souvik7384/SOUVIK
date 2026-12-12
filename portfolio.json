@@ -1,0 +1,81 @@
+{
+  "profile": {
+    "name": "Souvik",
+    "title": "Web Designer & Frontend Developer",
+    "location": "India",
+    "tagline": "Designing the digital future."
+  },
+  "contact": {
+    "email": "dassouvik0099@gmail.com",
+    "socials": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/souvik7384"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/souvik-das-ab707b312?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/souvik_sdx?fqnt=c3YzdXliOXVsZHFo"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "Plant Store",
+      "shortName": "BOTANICA",
+      "description": "A dark, modern storefront concept for a plant e-commerce brand.",
+      "category": "ecommerce",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "image": "images/plant.png",
+      "imageAlt": "Plant store website preview",
+      "url": "https://souvik7384.github.io/PlantShopPage02/"
+    },
+    {
+      "title": "Pizza E-commerce",
+      "shortName": "PIZZA LAB",
+      "description": "A bold food ordering and e-commerce website concept.",
+      "category": "ecommerce",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "image": "images/pizza (2).png",
+      "imageAlt": "Pizza e-commerce website preview",
+      "url": "https://sucharita98756-cloud.github.io/Pizza-Store-0.1/"
+    },
+    {
+      "title": "Weather Alert App",
+      "shortName": "WEATHER / NOW",
+      "description": "A clean weather dashboard and alert experience concept.",
+      "category": "web",
+      "tags": [
+        "UI Design",
+        "Responsive"
+      ],
+      "image": "images/weather.png",
+      "imageAlt": "Weather dashboard preview",
+      "url": "https://souvik7384.github.io/WeatherAlerts/"
+    },
+    {
+      "title": "Neon Portfolio",
+      "shortName": "SOUVIK / LAB",
+      "description": "An experimental visual direction for a creative developer portfolio.",
+      "category": "concept",
+      "tags": [
+        "Creative UI",
+        "Motion"
+      ],
+      "image": "images/portfolio.png",
+      "imageAlt": "Neon portfolio concept",
+      "url": "#contact"
+    }
+  ]
+}

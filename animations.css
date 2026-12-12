@@ -1,0 +1,7 @@
+/* Motion details */
+@keyframes scroll{0%{transform:translateY(0);opacity:1}80%{transform:translateY(17px);opacity:0}100%{transform:translateY(0);opacity:0}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(3deg)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes skill-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.planet{animation:float 7s ease-in-out infinite}.ring-a{animation:orbit 22s linear infinite}.ring-b{animation:orbit 32s linear infinite reverse}.dot-a{animation:float 4s ease-in-out infinite}.dot-b{animation:float 5s ease-in-out infinite reverse}
